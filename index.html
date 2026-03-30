@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMatch | Tu Curador de Historias 🎬</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVEGACIÓN -->
+    <nav>
+        <div class="logo">CINE<span class="red">MATCH</span></div>
+        <ul class="nav-links">
+            <li><a href="#recomendaciones">TOP PICKS</a></li>
+            <li><a href="#opiniones">OPINIONES</a></li>
+            <li><a href="#generos">GÉNEROS</a></li>
+            <li><a href="#newsletter" class="btn-nav">PRUEBA PRO</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO: ATMÓSFERA CINEMATOGRÁFICA -->
+    <header class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="trending">🔥 TENDENCIA ESTA SEMANA</span>
+            <h1>Historias que <br><span class="highlight">merecen</span> ser vistas</h1>
+            <p>Deja de navegar y empieza a mirar. Análisis profundo y recomendaciones personalizadas basadas en tu ADN cinéfilo.</p>
+            <div class="hero-btns">
+                <a href="#recomendaciones" class="btn-primary">EXPLORAR CATÁLOGO</a>
+                <a href="#generos" class="btn-secondary">VER GÉNEROS</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN: RECOMENDACIONES (TARJETAS DINÁMICAS) -->
+    <section class="picks" id="recomendaciones">
+        <div class="container">
+            <div class="section-title">
+                <h2>Recomendaciones del Editor</h2>
+                <p>Selecciones curadas para los paladares más exigentes.</p>
+            </div>
+            <div class="movie-grid">
+                <div class="movie-card">
+                    <div class="poster" style="background-image: url('https://images.unsplash.com/photo-1536440136628-849c177e76a1?q=80&w=400');">
+                        <span class="rating">9.2</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>El Horizonte Eterno</h3>
+                        <p>Ciencia Ficción • 2h 15m</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster" style="background-image: url('https://images.unsplash.com/photo-1626814026160-2237a95fc5a0?q=80&w=400');">
+                        <span class="rating">8.8</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Noches de Neón</h3>
+                        <p>Thriller / Noir • 1h 50m</p>
+                    </div>
+                </div>
+                <div class="movie-card">
+                    <div class="poster" style="background-image: url('https://images.unsplash.com/photo-1594909122845-11baa439b7bf?q=80&w=400');">
+                        <span class="rating">8.5</span>
+                    </div>
+                    <div class="movie-info">
+                        <h3>Sinfonía del Caos</h3>
+                        <p>Drama • Serie (3 Temp)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: OPINIONES (DISEÑO CLEAN) -->
+    <section class="reviews" id="opiniones">
+        <div class="review-wrapper">
+            <div class="review-text">
+                <span class="label">CRÍTICA PROFESIONAL</span>
+                <h2>Opiniones sin Spoilers</h2>
+                <p>Nuestros expertos desglosan la técnica, el guion y la actuación para que sepas exactamente qué esperar.</p>
+                <div class="quote-box">
+                    <blockquote>"Una obra maestra visual que redefine el género, aunque flaquea en su tercer acto."</blockquote>
+                    <cite>— CineMatch Review Team</cite>
+                </div>
+            </div>
+            <div class="review-image"></div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: GÉNEROS (FILTROS VISUALES) -->
+    <section class="genres" id="generos">
+        <h2 class="centered-h2">Explora por Género</h2>
+        <div class="genre-list">
+            <div class="genre-item">Acción</div>
+            <div class="genre-item active">Drama</div>
+            <div class="genre-item">Comedia</div>
+            <div class="genre-item">Terror</div>
+            <div class="genre-item">Documental</div>
+            <div class="genre-item">Anime</div>
+        </div>
+    </section>
+
+    <!-- CONTACTO / NEWSLETTER -->
+    <section class="contact" id="newsletter">
+        <div class="contact-box">
+            <h2>No te pierdas ningún estreno</h2>
+            <p>Suscríbete para recibir nuestra "Watchlist" semanal directamente en tu correo.</p>
+            <form class="contact-form">
+                <input type="email" placeholder="Tu correo electrónico" required>
+                <button type="submit">UNIRME A LA COMUNIDAD</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 CineMatch | Pasión por el Séptimo Arte.</p>
+    </footer>
+<script>
+(function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="BSVzV41gvLY-7vrtG96xr";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+</script>
+</body>
+</html>
